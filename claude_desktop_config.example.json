@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cerevox": {
+      "command": "python",
+      "args": ["-m", "cerevox_mcp_server"],
+      "env": {
+        "CEREVOX_API_KEY": "your-api-key-here"
+      }
+    }
+  }
+}
